@@ -1,0 +1,55 @@
+{
+  "nodes": [
+    {
+      "id": "input_node",
+      "type": "Input",
+      "label": "User Input",
+      "nodeCategory": "input"
+    },
+    {
+      "id": "schedule_agent",
+      "type": "Agent",
+      "label": "Schedule & Intention Agent",
+      "nodeCategory": "agent",
+      "agent_id": "699b3bf2df8f62ad9cdc2dd0",
+      "model": "gpt-4.1",
+      "provider": "openai",
+      "temperature": 0.4,
+      "top_p": 1
+    },
+    {
+      "id": "journal_agent",
+      "type": "Agent",
+      "label": "Journal Guide Agent",
+      "nodeCategory": "agent",
+      "agent_id": "699b3c01952ac769d7566f9a",
+      "model": "gpt-4.1",
+      "provider": "openai",
+      "temperature": 0.6,
+      "top_p": 0.95
+    },
+    {
+      "id": "pattern_agent",
+      "type": "Agent",
+      "label": "Pattern Analyst Agent",
+      "nodeCategory": "agent",
+      "agent_id": "699b3c14df8f62ad9cdc2dd2",
+      "model": "gpt-4.1",
+      "provider": "openai",
+      "temperature": 0.3,
+      "top_p": 1
+    },
+    {
+      "id": "output_node",
+      "type": "Output",
+      "label": "Output",
+      "nodeCategory": "end"
+    }
+  ],
+  "edges": [
+    { "source": "input_node", "target": "schedule_agent" },
+    { "source": "schedule_agent", "target": "journal_agent" },
+    { "source": "journal_agent", "target": "pattern_agent" },
+    { "source": "pattern_agent", "target": "output_node" }
+  ]
+}

@@ -1,0 +1,50 @@
+{
+  "agent_name": "Schedule & Intention Agent",
+  "agent_id": "699b3bf2df8f62ad9cdc2dd0",
+  "description": "Takes the selected protocol and user's intention, generates a full dosing calendar with dates, and creates personalized daily rating questions aligned to the intention",
+  "agent_type": "json",
+  "accessor": "result",
+  "auto_generated": true,
+  "response_schema": {
+    "schedule": [
+      {
+        "date": "string",
+        "day_number": "number",
+        "is_dose_day": "boolean",
+        "note": "string"
+      }
+    ],
+    "rating_questions": [
+      {
+        "id": "string",
+        "question": "string",
+        "low_anchor": "string",
+        "high_anchor": "string"
+      }
+    ],
+    "cycle_summary": "string",
+    "total_days": "number",
+    "total_dose_days": "number"
+  },
+  "example_response": {
+    "schedule": [
+      {
+        "date": "sample string",
+        "day_number": 0,
+        "is_dose_day": false,
+        "note": "sample string"
+      }
+    ],
+    "rating_questions": [
+      {
+        "id": "sample string",
+        "question": "sample string",
+        "low_anchor": "sample string",
+        "high_anchor": "sample string"
+      }
+    ],
+    "cycle_summary": "sample string",
+    "total_days": 0,
+    "total_dose_days": 0
+  }
+}

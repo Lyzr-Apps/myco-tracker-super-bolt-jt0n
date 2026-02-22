@@ -1,0 +1,30 @@
+{
+  "agent_name": "Journal Guide Agent",
+  "agent_id": "699b3c01952ac769d7566f9a",
+  "description": "Generates contextual journaling prompts based on the user's intention and current cycle day, collects the journal entry and daily intention-aligned ratings, and saves the session",
+  "agent_type": "json",
+  "accessor": "result",
+  "auto_generated": true,
+  "response_schema": {
+    "prompts": [
+      {
+        "id": "string",
+        "prompt_text": "string",
+        "category": "string"
+      }
+    ],
+    "encouragement": "string",
+    "reflection_summary": "string"
+  },
+  "example_response": {
+    "prompts": [
+      {
+        "id": "sample string",
+        "prompt_text": "sample string",
+        "category": "sample string"
+      }
+    ],
+    "encouragement": "sample string",
+    "reflection_summary": "sample string"
+  }
+}

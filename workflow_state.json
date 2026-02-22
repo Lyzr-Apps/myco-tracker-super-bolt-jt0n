@@ -1,0 +1,37 @@
+{
+  "agents": [
+    {
+      "agent_id": "699b3bf2df8f62ad9cdc2dd0",
+      "name": "Schedule & Intention Agent",
+      "node_id": "schedule_agent",
+      "model": "gpt-4.1",
+      "provider": "openai",
+      "temperature": 0.4,
+      "top_p": 1,
+      "type": "text",
+      "response_schema_file": "response_schemas/schedule_intention_agent_response.json"
+    },
+    {
+      "agent_id": "699b3c01952ac769d7566f9a",
+      "name": "Journal Guide Agent",
+      "node_id": "journal_agent",
+      "model": "gpt-4.1",
+      "provider": "openai",
+      "temperature": 0.6,
+      "top_p": 0.95,
+      "type": "text",
+      "response_schema_file": "response_schemas/journal_guide_agent_response.json"
+    },
+    {
+      "agent_id": "699b3c14df8f62ad9cdc2dd2",
+      "name": "Pattern Analyst Agent",
+      "node_id": "pattern_agent",
+      "model": "gpt-4.1",
+      "provider": "openai",
+      "temperature": 0.3,
+      "top_p": 1,
+      "type": "text",
+      "response_schema_file": "response_schemas/pattern_analyst_agent_response.json"
+    }
+  ]
+}

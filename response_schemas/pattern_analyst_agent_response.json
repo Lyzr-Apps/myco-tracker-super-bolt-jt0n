@@ -1,0 +1,72 @@
+{
+  "agent_name": "Pattern Analyst Agent",
+  "agent_id": "699b3c14df8f62ad9cdc2dd2",
+  "description": "Analyzes all accumulated journal entries and rating scores against the stated intention, identifies recurring themes, mood/progress trends, and delivers a structured insights report",
+  "agent_type": "json",
+  "accessor": "result",
+  "auto_generated": true,
+  "response_schema": {
+    "themes": [
+      {
+        "theme": "string",
+        "frequency": "number",
+        "description": "string"
+      }
+    ],
+    "rating_trends": [
+      {
+        "question_id": "string",
+        "question": "string",
+        "trend_direction": "string",
+        "average_score": "number",
+        "scores_over_time": [
+          {
+            "date": "string",
+            "score": "number"
+          }
+        ]
+      }
+    ],
+    "progress_narrative": "string",
+    "observations": [
+      {
+        "type": "string",
+        "title": "string",
+        "detail": "string"
+      }
+    ],
+    "overall_mood_trend": "string"
+  },
+  "example_response": {
+    "themes": [
+      {
+        "theme": "sample string",
+        "frequency": 0,
+        "description": "sample string"
+      }
+    ],
+    "rating_trends": [
+      {
+        "question_id": "sample string",
+        "question": "sample string",
+        "trend_direction": "sample string",
+        "average_score": 0,
+        "scores_over_time": [
+          {
+            "date": "sample string",
+            "score": 0
+          }
+        ]
+      }
+    ],
+    "progress_narrative": "sample string",
+    "observations": [
+      {
+        "type": "sample string",
+        "title": "sample string",
+        "detail": "sample string"
+      }
+    ],
+    "overall_mood_trend": "sample string"
+  }
+}
